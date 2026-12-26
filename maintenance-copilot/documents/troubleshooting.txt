@@ -1,15 +1,15 @@
-Troubleshooting: Conveyor Belt Vibration (self-created sample)
-Possible causes: incorrect belt tension, misaligned rollers, worn roller bearings, material build-up on pulleys, or loose mounting bolts.
-Actions: stop the conveyor, check belt tension, inspect roller alignment, clean the pulleys, replace worn bearings and tighten mounting bolts.
+Troubleshooting: Tractor Engine Overheating (self-created sample)
+Possible causes: low coolant, blocked radiator screen, loose or broken fan belt, or heavy continuous load.
+Actions: stop work and idle briefly, switch off and let the engine cool, clean the radiator screen, check the fan belt and top up coolant when cold.
 
-Troubleshooting: Conveyor Belt Drifting to One Side
-Possible causes: misaligned pulleys, uneven loading, or a badly joined splice.
-Actions: square the tail pulley, load material at the centre of the belt and inspect the splice.
+Troubleshooting: Tractor Does Not Start
+Possible causes: flat battery, loose battery terminals, empty fuel tank, air in the fuel line or PTO lever engaged.
+Actions: check the battery and terminals, check fuel, bleed the fuel line and disengage the PTO.
 
-Troubleshooting: Electric Motor Overheating
-Possible causes: overload, blocked cooling vents, a failing cooling fan, low supply voltage or damaged bearings.
-Actions: stop the motor and let it cool, clean the vents, check the fan, measure the supply voltage and check the load current against the nameplate.
+Troubleshooting: Irrigation Pump Low Water Flow
+Possible causes: blocked foot valve or strainer, air leak in the suction pipe, worn impeller or low motor voltage.
+Actions: clean the strainer, seal suction joints, prime the pump again and inspect the impeller.
 
-Troubleshooting: Centrifugal Pump Low Flow
-Possible causes: blocked suction strainer, air leak in the suction line, worn impeller or a partly closed valve.
-Actions: clean the strainer, check suction joints for leaks, confirm valves are open and inspect the impeller.
+Troubleshooting: Crop Sprayer Uneven Spray
+Possible causes: blocked or worn nozzles, low pressure or a dirty filter.
+Actions: clean the filter and nozzles with water and a soft brush, replace worn nozzles and check the pressure.

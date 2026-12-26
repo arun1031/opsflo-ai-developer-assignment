@@ -1,9 +1,9 @@
 # OpsFlo AI Developer Intern Assignment
 
-## Overview
+# Overview
 My implementation for the OpsFlo AI Developer Intern technical assessment.
 
-## Selected task
+## My Selected task
 **Task 4: Retrieval-Based AI Assistant (RAG)**, in `task-4-rag-assistant/`
 
 The **Farm Maintenance Copilot** answers questions about tractors, irrigation pumps and crop sprayers using only a document knowledge base, and shows the chunks behind each answer.

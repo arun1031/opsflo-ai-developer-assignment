@@ -5,18 +5,17 @@ from vector_store import build_index
 
 # (question, expected source file, or None if it should be refused)
 TESTS = [
-    ("How do I inspect a conveyor belt?", "conveyor_manual.txt"),
-    ("What causes unusual conveyor belt vibration?", "troubleshooting.txt"),
-    ("How often should conveyor rollers be inspected?", "preventive_maintenance_schedule.txt"),
-    ("What should I do before repairs?", "machine_safety.txt"),
-    ("Why is the electric motor overheating?", "troubleshooting.txt"),
-    ("How do I adjust the belt tension?", "conveyor_manual.txt"),
-    ("How do I start a centrifugal pump?", "operating_procedures.txt"),
-    ("My pump is giving low flow. What should I check?", "troubleshooting.txt"),
-    ("What is the recommended procedure for sensor calibration?", None),
+    ("How do I change the tractor engine oil?", "tractor_manual.txt"),
+    ("Why is my tractor engine overheating?", "troubleshooting.txt"),
+    ("How often should tractor engine oil be changed?", "preventive_maintenance_schedule.txt"),
+    ("What should I do before repairing farm equipment?", "machine_safety.txt"),
+    ("Why does my tractor not start?", "troubleshooting.txt"),
+    ("How do I clean the tractor air filter?", "tractor_manual.txt"),
+    ("How do I start an irrigation pump?", "operating_procedures.txt"),
+    ("My crop sprayer is spraying unevenly. What should I check?", "troubleshooting.txt"),
+    ("What is the best fertilizer for rice?", None),
     ("Who invented the telephone?", None),
 ]
-
 
 def main():
     build_index()

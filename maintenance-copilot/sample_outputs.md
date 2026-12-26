@@ -1,76 +1,83 @@
 # Sample outputs
 
-## How do I inspect a conveyor belt?
+## How do I change the tractor engine oil?
 
-**Status:** error | **Test:** fail
+**Status:** answered | **Test:** pass
 
-Could not generate an answer: LLM_API_KEY is missing. Copy .env.example to .env and add your key.
+1. Run the engine for 5 minutes to warm the oil, then switch it off and remove the key. [1]  
+2. Place a tray below the drain plug and remove the plug. [1]  
+3. Replace the oil filter, refit the plug and fill with the grade given in the tractor manual. [1]  
+4. Run the engine briefly, check for leaks and re‑check the level. [1]
 
-**Retrieved:** operating_procedures.txt (0.703), conveyor_manual.txt (0.664), conveyor_manual.txt (0.635), machine_safety.txt (0.617)
+**Retrieved:** tractor_manual.txt (0.83), operating_procedures.txt (0.523), tractor_manual.txt (0.427), machine_safety.txt (0.403)
 
-## What causes unusual conveyor belt vibration?
+## Why is my tractor engine overheating?
 
-**Status:** error | **Test:** fail
+**Status:** answered | **Test:** pass
+/.
+The engine can overheat because of low coolant, a blocked radiator screen, a loose or broken fan belt, or a heavy continuous load. [1]
 
-Could not generate an answer: LLM_API_KEY is missing. Copy .env.example to .env and add your key.
+**Retrieved:** troubleshooting.txt (0.789), tractor_manual.txt (0.516), troubleshooting.txt (0.427), machine_safety.txt (0.383)
 
-**Retrieved:** troubleshooting.txt (0.791), troubleshooting.txt (0.657), conveyor_manual.txt (0.59), machine_safety.txt (0.51)
+## How often should tractor engine oil be changed?
 
-## How often should conveyor rollers be inspected?
+**Status:** answered | **Test:** pass
 
-**Status:** error | **Test:** fail
+Every 250 hours – change the engine oil and oil filter. [2]
 
-Could not generate an answer: LLM_API_KEY is missing. Copy .env.example to .env and add your key.
+**Retrieved:** tractor_manual.txt (0.633), preventive_maintenance_schedule.txt (0.593), tractor_manual.txt (0.441), machine_safety.txt (0.362)
 
-**Retrieved:** conveyor_manual.txt (0.614), preventive_maintenance_schedule.txt (0.581), operating_procedures.txt (0.455), machine_safety.txt (0.423)
+## What should I do before repairing farm equipment?
 
-## What should I do before repairs?
+**Status:** answered | **Test:** pass
 
-**Status:** refused | **Test:** fail
+Switch off the engine or power, remove the key, and wait for all moving parts to stop before beginning any repairs. [1]
 
-The knowledge base does not have enough information to answer this.
+**Retrieved:** machine_safety.txt (0.535), preventive_maintenance_schedule.txt (0.516), preventive_maintenance_schedule.txt (0.413)
 
-**Retrieved:** preventive_maintenance_schedule.txt (0.341), preventive_maintenance_schedule.txt (0.341), machine_safety.txt (0.336)
+## Why does my tractor not start?
 
-## Why is the electric motor overheating?
+**Status:** answered | **Test:** pass
 
-**Status:** error | **Test:** fail
+The tractor may fail to start due to a flat battery, loose battery terminals, an empty fuel tank, air in the fuel line, or the PTO lever being engaged. [1]
 
-Could not generate an answer: LLM_API_KEY is missing. Copy .env.example to .env and add your key.
+**Retrieved:** troubleshooting.txt (0.787), operating_procedures.txt (0.599), troubleshooting.txt (0.595), machine_safety.txt (0.47)
 
-**Retrieved:** troubleshooting.txt (0.729), machine_safety.txt (0.311), troubleshooting.txt (0.273)
+## How do I clean the tractor air filter?
 
-## How do I adjust the belt tension?
+**Status:** answered | **Test:** pass
 
-**Status:** error | **Test:** fail
+Tap the dry air filter element gently to remove dust. Do not wash it unless the maker allows it, and replace it if the paper is torn or oily. [1]
 
-Could not generate an answer: LLM_API_KEY is missing. Copy .env.example to .env and add your key.
+**Retrieved:** tractor_manual.txt (0.807), tractor_manual.txt (0.487), preventive_maintenance_schedule.txt (0.4), machine_safety.txt (0.271)
 
-**Retrieved:** conveyor_manual.txt (0.657), conveyor_manual.txt (0.459), conveyor_manual.txt (0.459), machine_safety.txt (0.381)
+## How do I start an irrigation pump?
 
-## How do I start a centrifugal pump?
+**Status:** answered | **Test:** pass
 
-**Status:** error | **Test:** fail
+1. Check the suction pipe and foot valve. [1]  
+2. Prime the pump with water. [1]  
+3. Switch on the motor. [1]  
+4. Open the delivery valve slowly. [1]  
+*Never run the pump dry.* [1]
 
-Could not generate an answer: LLM_API_KEY is missing. Copy .env.example to .env and add your key.
+**Retrieved:** operating_procedures.txt (0.729), machine_safety.txt (0.617), troubleshooting.txt (0.438)
 
-**Retrieved:** operating_procedures.txt (0.81), troubleshooting.txt (0.568), preventive_maintenance_schedule.txt (0.556), machine_safety.txt (0.45)
+## My crop sprayer is spraying unevenly. What should I check?
 
-## My pump is giving low flow. What should I check?
+**Status:** answered | **Test:** pass
 
-**Status:** error | **Test:** fail
+Check the nozzles for blockages or wear, inspect the filter for dirt, and verify that the pump pressure is adequate. [1]
 
-Could not generate an answer: LLM_API_KEY is missing. Copy .env.example to .env and add your key.
+**Retrieved:** troubleshooting.txt (0.558), operating_procedures.txt (0.539), preventive_maintenance_schedule.txt (0.41), machine_safety.txt (0.281)
 
-**Retrieved:** troubleshooting.txt (0.667), operating_procedures.txt (0.386), preventive_maintenance_schedule.txt (0.382), machine_safety.txt (0.291)
-
-## What is the recommended procedure for sensor calibration?
+## What is the best fertilizer for rice?
 
 **Status:** refused | **Test:** pass
 
 The knowledge base does not have enough information to answer this.
 
-**Retrieved:** operating_procedures.txt (0.289), conveyor_manual.txt (0.259), preventive_maintenance_schedule.txt (0.241)
+**Retrieved:** operating_procedures.txt (0.271), preventive_maintenance_schedule.txt (0.257), operating_procedures.txt (0.232)
 
 ## Who invented the telephone?
 
@@ -78,4 +85,4 @@ The knowledge base does not have enough information to answer this.
 
 The knowledge base does not have enough information to answer this.
 
-**Retrieved:** conveyor_manual.txt (0.064), operating_procedures.txt (0.03), conveyor_manual.txt (0.027)
+**Retrieved:** tractor_manual.txt (0.085), machine_safety.txt (0.059), operating_procedures.txt (0.056)

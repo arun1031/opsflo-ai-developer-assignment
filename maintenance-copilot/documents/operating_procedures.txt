@@ -1,11 +1,11 @@
-Operating Procedure: Starting the Conveyor (self-created sample)
-1. Confirm all guards are fitted and nobody is near the belt.
-2. Clear any material left on the belt.
-3. Sound the warning alarm.
-4. Start the conveyor empty and watch it for one minute before loading.
+Operating Procedure: Starting the Tractor (self-created sample)
+1. Sit in the seat and apply the parking brake.
+2. Put the gear and PTO levers in neutral.
+3. Press the clutch and start the engine.
+4. Let it warm up for a few minutes before working.
 
-Operating Procedure: Stopping the Conveyor
-Stop the material feed first, let the belt empty completely, then press the stop button. Use the emergency stop only in an emergency.
+Operating Procedure: Starting an Irrigation Pump
+Check the suction pipe and foot valve, prime the pump with water, switch on the motor and open the delivery valve slowly. Never run the pump dry.
 
-Operating Procedure: Starting a Centrifugal Pump
-Open the suction valve, fill the casing with liquid (priming), start the motor, then slowly open the discharge valve. Never run the pump dry.
+Operating Procedure: Using a Crop Sprayer
+Fill the tank through the strainer, test with clean water first, check the spray pattern and do not spray in strong wind.

@@ -1,11 +1,11 @@
 Safety: Before Any Repair (self-created sample)
-Stop the equipment before performing repairs or adjustments. Isolate the power supply and apply lockout-tagout. Try the start button to confirm the machine cannot run.
+Switch off the engine or power, remove the key and wait for all moving parts to stop before repairs. Never repair farm equipment while it is running.
 
-Safety: Working Near Conveyor Belts
-Never reach into a running conveyor or remove guards while the belt is moving. Keep loose clothing, gloves and long hair away from rollers and pulleys. Know where the emergency stop cord is.
+Safety: Tractor Work
+Apply the parking brake and lower attached implements to the ground. Never open the radiator cap while the engine is hot. Stay clear of a rotating PTO shaft and keep its guard fitted.
 
-Safety: Electric Motors
-Only a qualified electrician may open a motor terminal box. Allow a hot motor to cool before touching it. Verify zero voltage with a tester before work.
+Safety: Irrigation Pumps
+Disconnect the electricity supply before touching the pump or motor. Never handle electrical parts with wet hands or while standing in water.
 
-Safety: Pumps
-Close the suction and discharge valves and release pressure before opening a pump casing. Wear eye protection and chemical-resistant gloves.
+Safety: Crop Sprayers and Chemicals
+Wear gloves, a mask and eye protection. Release pressure before opening the sprayer. Never blow through a blocked nozzle with your mouth.

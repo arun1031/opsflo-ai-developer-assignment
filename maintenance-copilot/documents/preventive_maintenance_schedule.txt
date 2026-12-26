@@ -1,15 +1,15 @@
-Preventive Maintenance Schedule: Conveyor Belt (self-created sample)
-Daily: visual check of belt, guards and emergency stop.
-Weekly: check belt tension and tracking.
-Monthly: inspect rollers, bearings and mounting bolts.
-Every 6 months: full inspection of the gearbox and drive pulley.
+Preventive Maintenance Schedule: Tractor (self-created sample)
+Daily: check engine oil, coolant, tyres and leaks.
+Every 50 hours: grease joints and check the fan belt.
+Every 250 hours: change engine oil and oil filter.
+Yearly: flush the cooling system.
 
-Preventive Maintenance Schedule: Electric Motor
-Weekly: check for unusual noise and temperature.
-Monthly: clean cooling vents.
-Yearly: test insulation resistance and replace worn bearings.
+Preventive Maintenance Schedule: Irrigation Pump
+Weekly: check for leaks and unusual noise.
+Monthly: clean the strainer and tighten mounting bolts.
+Before each season: check wiring and bearings.
 
-Preventive Maintenance Schedule: Centrifugal Pump
-Daily: check for seal leaks and abnormal noise.
-Monthly: check coupling alignment.
-Every 3 months: change the bearing oil.
+Preventive Maintenance Schedule: Crop Sprayer
+After every use: rinse the tank, filter and nozzles with clean water.
+Monthly: inspect hoses for cracks.
+Before each season: check nozzle output.
