@@ -17,12 +17,17 @@ def get_store():
 
 
 def build_index():
-    """Rebuild from scratch so re-running never creates duplicate chunks."""
+    """Rebuild the index without deleting the Chroma collection."""
     chunks = split_documents(load_documents())
-    get_store().delete_collection()
-    get_store().add_documents(chunks)
-    return len(chunks)
+    store = get_store()
 
+    existing_ids = store.get()["ids"]
+
+    if existing_ids:
+        store.delete(ids=existing_ids)
+
+    store.add_documents(chunks)
+    return len(chunks)
 
 def ensure_index():
     if not get_store().get(limit=1)["ids"]:
