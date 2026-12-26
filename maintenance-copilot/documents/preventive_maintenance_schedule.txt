@@ -1,0 +1,15 @@
+Preventive Maintenance Schedule: Conveyor Belt (self-created sample)
+Daily: visual check of belt, guards and emergency stop.
+Weekly: check belt tension and tracking.
+Monthly: inspect rollers, bearings and mounting bolts.
+Every 6 months: full inspection of the gearbox and drive pulley.
+
+Preventive Maintenance Schedule: Electric Motor
+Weekly: check for unusual noise and temperature.
+Monthly: clean cooling vents.
+Yearly: test insulation resistance and replace worn bearings.
+
+Preventive Maintenance Schedule: Centrifugal Pump
+Daily: check for seal leaks and abnormal noise.
+Monthly: check coupling alignment.
+Every 3 months: change the bearing oil.

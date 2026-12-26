@@ -1,0 +1,11 @@
+Operating Procedure: Starting the Conveyor (self-created sample)
+1. Confirm all guards are fitted and nobody is near the belt.
+2. Clear any material left on the belt.
+3. Sound the warning alarm.
+4. Start the conveyor empty and watch it for one minute before loading.
+
+Operating Procedure: Stopping the Conveyor
+Stop the material feed first, let the belt empty completely, then press the stop button. Use the emergency stop only in an emergency.
+
+Operating Procedure: Starting a Centrifugal Pump
+Open the suction valve, fill the casing with liquid (priming), start the motor, then slowly open the discharge valve. Never run the pump dry.

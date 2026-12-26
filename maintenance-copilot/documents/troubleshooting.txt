@@ -1,0 +1,15 @@
+Troubleshooting: Conveyor Belt Vibration (self-created sample)
+Possible causes: incorrect belt tension, misaligned rollers, worn roller bearings, material build-up on pulleys, or loose mounting bolts.
+Actions: stop the conveyor, check belt tension, inspect roller alignment, clean the pulleys, replace worn bearings and tighten mounting bolts.
+
+Troubleshooting: Conveyor Belt Drifting to One Side
+Possible causes: misaligned pulleys, uneven loading, or a badly joined splice.
+Actions: square the tail pulley, load material at the centre of the belt and inspect the splice.
+
+Troubleshooting: Electric Motor Overheating
+Possible causes: overload, blocked cooling vents, a failing cooling fan, low supply voltage or damaged bearings.
+Actions: stop the motor and let it cool, clean the vents, check the fan, measure the supply voltage and check the load current against the nameplate.
+
+Troubleshooting: Centrifugal Pump Low Flow
+Possible causes: blocked suction strainer, air leak in the suction line, worn impeller or a partly closed valve.
+Actions: clean the strainer, check suction joints for leaks, confirm valves are open and inspect the impeller.
